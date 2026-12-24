@@ -94,13 +94,13 @@ function exportLog(x) {
 
 const G = [
 ['Resus','Resuscitation',['Adult medical resuscitation','Adult trauma resuscitation','Pediatric medical resuscitation','Pediatric trauma resuscitation','Neonatal resuscitation','Neonatal assessment at delivery','Electrical cardioversion','Chemical cardioversion','Defibrillation','ED thoracotomy']],
-['Airway','Airway and breathing',['Intubation','Cricothyrotomy','Noninvasive ventilation','Ventilator management','Fiberoptic laryngoscopy']],
-['Vascular','Vascular access',['Central line','Arterial line','Intraosseous access','Pediatric vascular access','US-guided peripheral IV','Umbilical line']],
-['Chest','Heart and chest',['Cardiac pacing','Pericardiocentesis','Chest tube / pigtail','Thoracentesis']],
+['Airway','Airway and Breathing',['Intubation','Cricothyrotomy','Noninvasive ventilation','Ventilator management','Fiberoptic laryngoscopy']],
+['Vascular','Vascular Access',['Central line','Arterial line','Intraosseous access','Pediatric vascular access','US-guided peripheral IV','Umbilical line']],
+['Chest','Heart and Chest',['Cardiac pacing','Pericardiocentesis','Chest tube / pigtail','Thoracentesis']],
 ['Abd/GU/OB','Abdomen, GU and OB',['Paracentesis','G-tube replacement','Balloon tamponade (UGI)','Hemorrhoid excision','Testicular detorsion','Paraphimosis reduction','Priapism management','Vaginal delivery','Bakri balloon placement','Resuscitative hysterotomy']],
-['HEENT','Head, eye, ENT',['Epistaxis control','Peritonsillar abscess','Lateral canthotomy','Corneal FB removal','Auricular / other hematoma']],
-['Skin/MSK','Skin, bone and joint',['Laceration repair','Incision and drainage','Foreign body removal','Escharotomy','Splinting','Fracture reduction','Dislocation reduction','Arthrocentesis']],
-['Neuro/Anes','Neuro and anesthesia',['Lumbar puncture','Procedural sedation','Nerve block']],
+['HEENT','Head, Eye and ENT',['Epistaxis control','Peritonsillar abscess','Lateral canthotomy','Corneal FB removal','Auricular / other hematoma']],
+['Skin/MSK','Skin, Bone and Joint',['Laceration repair','Incision and drainage','Foreign body removal','Escharotomy','Splinting','Fracture reduction','Dislocation reduction','Arthrocentesis']],
+['Neuro/Anes','Neuro and Anesthesia',['Lumbar puncture','Procedural sedation','Nerve block']],
 ['Ultrasound','Ultrasound',['FAST','Cardiac US','Aorta US','OB transabdominal','OB transvaginal','Biliary US','Renal/Bladder US','DVT US','Pulmonary US','Soft tissue / MSK US','Ocular US','Bowel US']]];
 const BUILTIN = G.flatMap(g => g[2]);
 const FAVS = ['Intubation','Central line','Laceration repair','Procedural sedation','FAST','Cardiac US','Incision and drainage','Splinting','Adult medical resuscitation','Lumbar puncture'];

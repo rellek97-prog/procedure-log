@@ -119,7 +119,7 @@ const COLORS = [['#b4232f','#fdebed','#ff9ba3'],['#0a5f9e','#e4f1fb','#8ecbf5'],
 const RANGES = [['1y','Last 12 mo'],['2y','Last 2 years'],['all','All time']];
 const COLS = [['Date of service','date'],['Proc','proc'],['Site','loc'],['Notes','skip']];
 const FIELDS = [['date','Month and year'],['proc','Procedure'],['loc','Location'],['age','Age group'],['role','Role'],['skip','Skip']];
-const SITES = ['SHH Pcola', 'Baptist'];
+const SITES = ['Main ED', 'North ED'];
 const IMPORT = [['ETT', 'Intubation', 5], ['CVL R IJ', 'Central line', 3], ['LP', 'Lumbar puncture', 2], ['CT 28Fr', 'Chest tube / pigtail', 2]];
 
 function entry(o) { return { id: 0, name: '', peds: false, sup: false, sim: false, comp: false, note: '', compNote: '', us: false, size: 0, date: NOW, fac: 0, ...o }; }
